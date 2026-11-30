@@ -1,4 +1,4 @@
-// 공고 항목마다 이 프로젝트에서 한 것과 근거.
+// 차량 IVI 테스트 자동화의 역량 항목마다 이 프로젝트에서 한 것과 근거.
 // build-docs.mjs 가 이 표로 두 가지를 만든다.
 //   1) site/index.html 첫 화면의 '요구 역량' 목차 (<!-- fit:start --> ~ <!-- fit:end -->)
 //   2) 결과 페이지의 ?req=<id> 거르기 (그 항목의 근거가 되는 테스트만 보여 준다)
@@ -12,8 +12,8 @@
 
 export const GROUPS = [
   { id: "duty", label: "주요 업무" },
-  { id: "must", label: "자격요건" },
-  { id: "plus", label: "우대사항" },
+  { id: "must", label: "기본 역량" },
+  { id: "plus", label: "확장 역량" },
 ];
 
 export const REQUIREMENTS = [
@@ -100,7 +100,7 @@ export const REQUIREMENTS = [
     link: { href: "docs/flaky-report.html", label: "반복 실행 통계" },
   },
   {
-    id: "experience", group: "must", title: "테스트 자동화나 QA 3년 이상",
+    id: "experience", group: "must", title: "테스트 자동화·QA 경력",
     done: "게임 QA 8년차(2017.12부터 약 7년 10개월, 회사 4곳). 멀티플랫폼 호환성, 라이브 업데이트와 BM, 글로벌 현지화 검수, AI R&D 연계 테스트 대시보드 구축. ISTQB CTFL. 자동화는 바이브 코딩으로 만든 웹 BVT 도구(개인 포트폴리오, 엑셀 BVT 대시보드 + Playwright·pytest, 공개 웹 서비스 BVT 70개 중 47개 자동화)와 이 프로젝트입니다.",
     link: { href: "docs/portfolio.html#만든-사람과-만든-방식", label: "경력" },
   },

@@ -11,7 +11,7 @@
 | 결과 페이지 필터·이동 버튼 높이 (390px) | 44px |
 | 키보드 Tab 이동 | 첫 6개 요소 모두 2px 외곽선이 보임([focus-1440.jpg](focus-1440.jpg)) |
 | 주 버튼 hover 바탕 | `rgb(75, 86, 193)` = `--primary-pressed`, 흰 글씨 대비 6.2:1 (전에는 `#828fff`, 2.9:1) |
-| 공고 항목 → 근거 → 목차 복귀 | 목차의 'UI와 CarProperty/VHAL을 잇는 E2E' → `docs/test-results.html?req=e2e`(배너에 항목 이름) → '요구 역량 목차' 버튼 → `index.html#fit` |
+| 역량 항목 → 근거 → 목차 복귀 | 목차의 'UI와 CarProperty/VHAL을 잇는 E2E' → `docs/test-results.html?req=e2e`(배너에 항목 이름) → '요구 역량 목차' 버튼 → `index.html#fit` |
 | 첫 화면 소개 문단 폭 | 38rem(한 줄 약 36자), 행간 1.6 ([index-1440.jpg](index-1440.jpg)) |
 
 ## 화면
@@ -21,6 +21,8 @@
 | [index-1440.jpg](index-1440.jpg), [index-768.jpg](index-768.jpg), [index-390.jpg](index-390.jpg) | 첫 화면 |
 | [results-390.jpg](results-390.jpg) | 휴대폰 폭의 테스트 결과 페이지 |
 | [focus-1440.jpg](focus-1440.jpg) | Tab으로 이동한 뒤의 포커스 표시 |
+
+1440px 두 장은 이때 확인한 부분(소개 문단, 메뉴 포커스)까지만 남기고, 2026-11-30에 아랫부분을 잘랐습니다.
 
 ## 한계
 

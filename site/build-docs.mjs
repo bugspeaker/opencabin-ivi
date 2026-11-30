@@ -7,7 +7,7 @@
 // 테스트 결과 페이지(test-results.html)는 site/results/results.json 으로 만든다
 // (ivi-tests/tools/publish_results.py 가 실행 기록과 끝 화면에서 만든다).
 // 소개 페이지(site/index.html)의 숫자 띠와 기기별 결과(<!-- stats:… -->, <!-- devices:… -->),
-// 공고 항목별 근거 페이지(site/fit.html)의 목차(<!-- fit:… -->)도 같은 자료로 다시 쓴다.
+// 역량 항목별 근거 페이지(site/fit.html)의 목차(<!-- fit:… -->)도 같은 자료로 다시 쓴다.
 // 숫자를 손으로 쓰지 않는다: 같은 페이지 안에서 시간이 1초씩 달랐던 일이 있다 (2026-11-18 검토).
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from "node:fs";
 import path from "node:path";
@@ -366,7 +366,7 @@ function renderResults(page) {
         <p class="req-note" id="req-note"></p>
       </div>
       <div class="req-actions">
-        <a class="req-btn" href="../fit.html">공고 항목 목록</a>
+        <a class="req-btn" href="../fit.html">역량 항목 목록</a>
         <button type="button" class="req-btn" id="req-clear">전체 테스트 보기</button>
       </div>
     </section>
@@ -484,7 +484,7 @@ function renderResults(page) {
 const ARROW = `<svg class="fit-arrow" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 function renderFit({ reqs }) {
-  // '완료' 표시와 점수(13 / 16)는 두지 않는다: 공고 항목에 완료 기준이 없어 "무엇을 기준으로 완료인가"만 묻게 된다 (2026-11-18 검토).
+  // '완료' 표시와 점수(13 / 16)는 두지 않는다: 역량 항목에 완료 기준이 없어 "무엇을 기준으로 완료인가"만 묻게 된다 (2026-11-18 검토).
   // 오른쪽에는 근거의 종류(테스트 몇 개, 기록)만, 모의 환경이나 개념 적용인 항목은 그 사실만 표시한다
   const row = (r) => {
     if (r.gap) {
@@ -513,7 +513,7 @@ function renderFit({ reqs }) {
   };
   const [duty, ...rest] = GROUPS;
   // 제목과 설명은 fit.html 에 직접 쓴다. 여기서는 목록만 만든다
-  return `<section id="fit" class="fit" aria-label="공고 항목">
+  return `<section id="fit" class="fit" aria-label="역량 항목">
     <div class="wrap fit-cols">
       <div class="fit-col">
         ${group(duty)}
@@ -629,7 +629,7 @@ function writeIndex() {
   fillBlocks(INDEX, [["stats", renderStats(idx, RESULTS)], ["devices", renderDevices(RESULTS)],
     ...(HISTORY ? [["history", renderHistory(HISTORY)]] : [])]);
   fillBlocks(FIT, [["fit", renderFit(idx)]]);
-  console.log("site/results/results.json + site/requirements.mjs → site/index.html (숫자 띠, 기기별 결과), site/fit.html (공고 항목별 근거)");
+  console.log("site/results/results.json + site/requirements.mjs → site/index.html (숫자 띠, 기기별 결과), site/fit.html (역량 항목별 근거)");
 }
 
 mkdirSync(OUT, { recursive: true });

@@ -257,7 +257,7 @@ abbr[title] { text-decoration: underline dotted; text-decoration-color: var(--in
   .rtest:has(.shot-cell:nth-child(3)) { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 820px) {
-  /* 손가락으로 누르는 화면에서는 필터 칩, 이동, 공고 항목 버튼, 닫기를 44px 로 (데스크톱 32px) */
+  /* 손가락으로 누르는 화면에서는 필터 칩, 이동, 역량 항목 버튼, 닫기를 44px 로 (데스크톱 32px) */
   .jump, .chip, .req-btn, .viewer-close { height: 44px; }
   .case-shots, .case-shots:has(> .shot-cell:nth-child(3)) { grid-template-columns: 1fr; }
   .filters { top: var(--nav-h); }
