@@ -6,8 +6,8 @@
   --canvas: #ffffff; --surface-1: #f9fafb; --surface-2: #f2f4f6; --surface-3: #e9ecef;
   --hairline: #e5e8eb; --hairline-strong: #d1d6db;
   --success: #0b7d43; --danger: #d92d33;
-  --font-display: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
-  --font-text: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Pretendard Variable", Pretendard, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-text: "Pretendard Variable", Pretendard, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --r-sm: 6px; --r-md: 8px; --r-lg: 12px;
   --nav-h: 56px;
@@ -18,7 +18,7 @@
 html { color-scheme: light; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--canvas); color: var(--ink-muted);
-  font-family: var(--font-text); font-size: 16px; line-height: 1.75; letter-spacing: -0.05px;
+  font-family: var(--font-text); font-size: 16px; line-height: 1.75; letter-spacing: 0;
   -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
 }
 a { color: inherit; }
@@ -45,7 +45,7 @@ abbr[title] { text-decoration: underline dotted; text-decoration-color: var(--in
 
 /* 3단: 문서 목록 · 본문 · 이 문서 목차 */
 .layout { display: grid; grid-template-columns: 220px minmax(0, 1fr) 220px; gap: 48px; max-width: 1400px; margin: 0 auto; padding: 0 24px; }
-.side, .toc { position: sticky; top: calc(var(--nav-h) + 24px); align-self: start; max-height: calc(100vh - var(--nav-h) - 48px); overflow: auto; padding: 24px 0; }
+.side, .toc { position: sticky; top: calc(var(--nav-h) + 24px); align-self: start; max-height: calc(100vh - var(--nav-h) - 48px); max-height: calc(100dvh - var(--nav-h) - 48px); overflow: auto; padding: 24px 0; }
 .side nav { display: grid; gap: 2px; }
 .side a { display: block; padding: 6px 10px; border-radius: var(--r-md); font-size: 14px; line-height: 1.4; color: var(--ink-subtle); text-decoration: none; }
 .side a:hover { color: var(--ink); background: var(--surface-1); }
@@ -248,7 +248,7 @@ abbr[title] { text-decoration: underline dotted; text-decoration-color: var(--in
 .viewer-bar { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 16px; border-bottom: 1px solid var(--hairline); }
 .viewer-bar p { margin: 0; flex: 1; font-size: 13px; color: var(--ink-muted); }
 .viewer-close { height: 32px; padding: 0 12px; border-radius: var(--r-md); border: 1px solid var(--hairline-strong); background: var(--surface-2); color: var(--ink); font: 500 13px var(--font-text); cursor: pointer; }
-#viewer img { display: block; width: 100%; height: auto; max-height: calc(94vh - 60px); object-fit: contain; margin: 0; border: 0; border-radius: 0; background: #000; }
+#viewer img { display: block; width: 100%; height: auto; max-height: calc(94vh - 60px); object-fit: contain; margin: 0; border: 0; border-radius: 0; background: #0a0a0a; }
 
 @container (max-width: 860px) {
   .rtest { grid-template-columns: minmax(0, 1fr); }
