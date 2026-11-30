@@ -3,11 +3,11 @@
 # OpenCabin IVI
 
 **차량 화면과 차량 신호를 함께 확인하는 AAOS IVI 테스트 자동화**<br>
-42dot Test Automation Engineer (IVI System) 지원 포트폴리오
+테스트 자동화 포트폴리오
 
 [![포트폴리오 보기](docs/images/readme/btn-portfolio.svg)](https://bugspeaker.github.io/opencabin-ivi/)
 [![테스트 결과](docs/images/readme/btn-results.svg)](https://bugspeaker.github.io/opencabin-ivi/site/docs/test-results.html)
-[![공고 항목별 근거](docs/images/readme/btn-fit.svg)](https://bugspeaker.github.io/opencabin-ivi/site/fit.html)
+[![역량 항목별 근거](docs/images/readme/btn-fit.svg)](https://bugspeaker.github.io/opencabin-ivi/site/fit.html)
 [![상세 문서](docs/images/readme/btn-docs.svg)](docs/portfolio.md)
 
 <br><br>
@@ -125,7 +125,7 @@ site/                 소개 사이트 (GitHub Pages)
 
 | 문서 | 내용 |
 |---|---|
-| [상세 문서](docs/portfolio.md) | 공고 대응표, 테스트 환경, 결함 분석, 검증 전략, CI를 정리했습니다. |
+| [상세 문서](docs/portfolio.md) | 역량 대응표, 테스트 환경, 결함 분석, 검증 전략, CI를 정리했습니다. |
 | [테스트 결과](docs/test-results.md) | 테스트 150개의 판정과 판정 직후 화면을 보여 줍니다. |
 | [반복 실행 통계](docs/flaky-report.md) | 두 기기 × 3회 실행의 테스트별 불안정률입니다. |
 | [전체 실행 기록](docs/run-history.md) | 원자료가 남은 E2E 실행을 모두 합친 수와, 실패·재시도 통과마다 원인입니다. |

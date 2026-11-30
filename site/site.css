@@ -392,7 +392,7 @@ a.stat:hover { background: var(--bg-soft); }
 .link-card.main span { color: rgb(255 255 255 / 0.85); }
 .foot-note { margin: 48px 0 0; padding-top: 24px; border-top: 1px solid rgb(255 255 255 / 0.12); font-size: 13.5px; color: rgb(255 255 255 / 0.66); }
 
-/* ---------- 공고 항목별 근거 (fit.html, build-docs.mjs 가 채운다) ---------- */
+/* ---------- 역량 항목별 근거 (fit.html, build-docs.mjs 가 채운다) ---------- */
 .page-head { padding-top: 72px; padding-bottom: 40px; }
 .page-head .lead { max-width: 860px; }
 .fit { padding-bottom: 96px; }

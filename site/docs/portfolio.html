@@ -44,7 +44,7 @@
 <blockquote class="callout callout-tip"><p class="callout-title">안내</p>
 <p>짧게 보려면 <a href="https://bugspeaker.github.io/opencabin-ivi/" target="_blank" rel="noopener">포트폴리오 첫 화면</a>을 먼저 보세요. 이 문서는 근거를 모두 적은 상세 문서입니다.</p>
 </blockquote>
-<p>지원 직무: 42dot Test Automation Engineer (IVI System)<br>결과 기준: 2026-11-24 실행(커밋 <code>101de99</code>, 앱 0.4.2, 테스트 150개, 두 기기 × 3회). 세 번째 기기 갤럭시 폴드는 같은 커밋으로 한 번 돌렸습니다(<a href="#세-번째-기기에서-찾은-배치-결함-갤럭시-폴드">3장 끝</a>). 이전 실행과 그때의 코드 시점은 <a href="readme.html#결과-자료와-검증-시점">README의 &#39;결과 자료와 검증 시점&#39;</a>에 있습니다.</p>
+<p>목표 직무: 차량 IVI 테스트 자동화<br>결과 기준: 2026-11-24 실행(커밋 <code>101de99</code>, 앱 0.4.2, 테스트 150개, 두 기기 × 3회). 세 번째 기기 갤럭시 폴드는 같은 커밋으로 한 번 돌렸습니다(<a href="#세-번째-기기에서-찾은-배치-결함-갤럭시-폴드">3장 끝</a>). 이전 실행과 그때의 코드 시점은 <a href="readme.html#결과-자료와-검증-시점">README의 &#39;결과 자료와 검증 시점&#39;</a>에 있습니다.</p>
 <p><img data-md src="../../docs/images/p9-guidance.png" alt="주행 중 경로 안내" loading="lazy"></p>
 <p>화면을 누르면 CarProperty/VHAL 값이 바뀌는지, 차량 신호가 바뀌면 화면이 따라오는지를 E2E로 확인하는 pytest 프레임워크입니다. 테스트 대상은 이 프로젝트에서 만든 가상 IVI 앱이고, 같은 테스트 150개를 AAOS 에뮬레이터와 화웨이 태블릿에서 돌리고, 2026-11-23에는 갤럭시 폴드를 세 번째 기기로 붙였습니다. 에뮬레이터에서는 CarService와 에뮬레이터의 VHAL(가상 차량 값)을 거치고, 태블릿에서는 앱 안에 둔 Mock 차량 서비스를 씁니다. 실제 차량, HIL, CAN 장비는 쓰지 않았습니다.</p>
 <h2 id="한눈에-보기"><a class="anchor" href="#한눈에-보기" aria-hidden="true">#</a>한눈에 보기</h2>
@@ -132,7 +132,7 @@
 
 <h2 id="목차"><a class="anchor" href="#목차" aria-hidden="true">#</a>목차</h2>
 <ol>
-<li><a href="#1-공고-요구사항과-한-일">공고 요구사항과 한 일</a></li>
+<li><a href="#1-직무-역량과-한-일">직무 역량과 한 일</a></li>
 <li><a href="#2-테스트-환경-구조">테스트 환경 구조</a></li>
 <li><a href="#3-결함과-원인-분석">결함과 원인 분석</a></li>
 <li><a href="#4-검증-전략">검증 전략</a></li>
@@ -145,10 +145,10 @@
 <li><a href="#11-저장소-안내">저장소 안내</a></li>
 </ol>
 <hr>
-<h2 id="1-공고-요구사항과-한-일"><a class="anchor" href="#1-공고-요구사항과-한-일" aria-hidden="true">#</a>1. 공고 요구사항과 한 일</h2>
+<h2 id="1-직무-역량과-한-일"><a class="anchor" href="#1-직무-역량과-한-일" aria-hidden="true">#</a>1. 직무 역량과 한 일</h2>
 <h3 id="주요-업무"><a class="anchor" href="#주요-업무" aria-hidden="true">#</a>주요 업무</h3>
 <div class="table"><table><thead><tr>
-<th>공고의 주요 업무</th>
+<th>주요 업무</th>
 <th>이 프로젝트에서 한 일</th>
 <th>자세히</th>
 </tr>
@@ -188,13 +188,13 @@
 <td><a href="#8-1-flaky-관리">8-1</a>, <a href="flaky-report.html">반복 실행 통계</a></td>
 </tr>
 </tbody></table></div>
-<h3 id="자격요건"><a class="anchor" href="#자격요건" aria-hidden="true">#</a>자격요건</h3>
+<h3 id="기본-역량"><a class="anchor" href="#기본-역량" aria-hidden="true">#</a>기본 역량</h3>
 <div class="table"><table><thead><tr>
-<th>공고의 자격요건</th>
+<th>기본 역량</th>
 <th>이 프로젝트에서 한 일</th>
 </tr>
 </thead><tbody><tr>
-<td>테스트 자동화나 QA 3년 이상</td>
+<td>테스트 자동화·QA 경력</td>
 <td>게임 QA 8년차(2017.12부터 약 7년 10개월, 회사 4곳). 멀티플랫폼 호환성, 라이브 업데이트와 BM, 글로벌 현지화 검수, 외부 QA사·퍼블리셔 협업, AI R&amp;D 연계 테스트 대시보드 구축. ISTQB CTFL. 자동화는 바이브 코딩으로 만든 웹 BVT 도구(개인 포트폴리오, 엑셀 BVT 대시보드 + Playwright·pytest, 공개 웹 서비스 BVT 70개 중 47개 자동화)와 이 프로젝트입니다(<a href="#만든-사람과-만든-방식">만든 사람과 만든 방식</a>).</td>
 </tr>
 <tr>
@@ -218,9 +218,9 @@
 <td>PR 단위로 작업했고, GitHub Actions가 PR마다 앱 빌드, 앱 단위 테스트, 프레임워크 단위 테스트, 호스트 러너의 AAOS 에뮬레이터 smoke 13개를 돌립니다. 태블릿과 전체 회귀를 돌리는 e2e job은 self-hosted Bench용으로 작성했고 GitHub에서는 돌리지 않았습니다 (<a href="#8-3-github-실행-기록">8-3</a>).</td>
 </tr>
 </tbody></table></div>
-<h3 id="우대사항"><a class="anchor" href="#우대사항" aria-hidden="true">#</a>우대사항</h3>
+<h3 id="확장-역량"><a class="anchor" href="#확장-역량" aria-hidden="true">#</a>확장 역량</h3>
 <div class="table"><table><thead><tr>
-<th>공고의 우대사항</th>
+<th>확장 역량</th>
 <th>지금 상태</th>
 </tr>
 </thead><tbody><tr>
@@ -1275,7 +1275,7 @@
 <td class="nw"><img src="../../docs/images/fqa/results-page.png" width="640" alt="테스트 결과 페이지: 기기별 요약과, 테스트마다 AAOS와 태블릿의 판정 직후 화면"></td>
 </tr>
 </tbody></table></div>
-<h4 id="11-18-우대사항-3개가-비어-있었습니다"><a class="anchor" href="#11-18-우대사항-3개가-비어-있었습니다" aria-hidden="true">#</a>11-18 우대사항 3개가 비어 있었습니다</h4>
+<h4 id="11-18-확장-역량-3개를-채울-방법을-물었습니다"><a class="anchor" href="#11-18-확장-역량-3개를-채울-방법을-물었습니다" aria-hidden="true">#</a>11-18 확장 역량 3개를 채울 방법을 물었습니다</h4>
 <p>차량 네트워크, REST·원격 전원, 기능 안전 항목이 비어 있어 지금 방법으로는 정말 안 되는지 물었습니다. Test Bench REST API, 원격 전원, 가상 CAN, 요구사항 추적표를 모의 환경으로 만들고 &#39;일부&#39;로 표시했습니다. <a href="phase9-bench.html">9단계 기록</a> · <a href="https://github.com/bugspeaker/opencabin-ivi/commit/84b63d6" target="_blank" rel="noopener"><code>84b63d6</code></a></p>
 <h4 id="11-23-테스트-범위가-충분한지-다시-봐-달라고-했습니다"><a class="anchor" href="#11-23-테스트-범위가-충분한지-다시-봐-달라고-했습니다" aria-hidden="true">#</a>11-23 테스트 범위가 충분한지 다시 봐 달라고 했습니다</h4>
 <p>요구사항 조건, 앱의 화면 요소(testTag), 주행 중 제한의 허용 쪽, 경계값, 기기·화면, 단위 테스트 커버리지로 다시 대 보게 했습니다. 테스트가 없던 조건 2개와 화면 요소 약 30개를 찾아 E2E 11개를 더했고, 추적표 도구가 폴드 칸 때문에 멈춰 있던 것도 이때 드러나 고쳤습니다. 테스트가 늘었으니 헤드라인도 새 실행으로 바꾸자고 해서, 두 기기 × 3회를 다시 돌리고 이전 반복 자료는 그대로 남겼습니다. <a href="#4-4-테스트-범위-점검">4-4</a> · <a href="https://github.com/bugspeaker/opencabin-ivi/commit/55419f7" target="_blank" rel="noopener"><code>55419f7</code></a></p>
@@ -1403,7 +1403,7 @@
 </tbody></table></div>
 
   </main>
-  <nav class="toc" aria-label="이 문서의 목차"><p class="eyebrow">이 문서</p><a class="l2" href="#한눈에-보기">한눈에 보기</a><a class="l3" href="#결과">결과</a><a class="l2" href="#만든-사람과-만든-방식">만든 사람과 만든 방식</a><a class="l2" href="#목차">목차</a><a class="l2" href="#1-공고-요구사항과-한-일">1. 공고 요구사항과 한 일</a><a class="l3" href="#주요-업무">주요 업무</a><a class="l3" href="#자격요건">자격요건</a><a class="l3" href="#우대사항">우대사항</a><a class="l2" href="#2-테스트-환경-구조">2. 테스트 환경 구조</a><a class="l2" href="#3-결함과-원인-분석">3. 결함과 원인 분석</a><a class="l3" href="#세-번째-기기에서-찾은-배치-결함-갤럭시-폴드">세 번째 기기에서 찾은 배치 결함 (갤럭시 폴드)</a><a class="l3" href="#플랫폼-설정을-읽다-찾은-정지-상태-결함">플랫폼 설정을 읽다 찾은 정지 상태 결함</a><a class="l3" href="#결함을-일부러-넣어-본-실험">결함을 일부러 넣어 본 실험</a><a class="l2" href="#4-검증-전략">4. 검증 전략</a><a class="l3" href="#4-1-게이트-단계와-기준">4-1. 게이트 단계와 기준</a><a class="l3" href="#4-2-서비스별-검증">4-2. 서비스별 검증</a><a class="l3" href="#4-3-판정-기준">4-3. 판정 기준</a><a class="l3" href="#4-4-테스트-범위-점검">4-4. 테스트 범위 점검</a><a class="l2" href="#5-e2e-테스트-설계">5. E2E 테스트 설계</a><a class="l3" href="#5-1-양방향-검증과-area-단위-판정">5-1. 양방향 검증과 area 단위 판정</a><a class="l3" href="#5-2-설계-기법">5-2. 설계 기법</a><a class="l3" href="#5-3-테스트-격리">5-3. 테스트 격리</a><a class="l3" href="#5-4-신호-주입-명령">5-4. 신호 주입 명령</a><a class="l2" href="#6-테스트하기-쉽게-앱을-바꾼-점">6. 테스트하기 쉽게 앱을 바꾼 점</a><a class="l2" href="#7-기술-스택">7. 기술 스택</a><a class="l2" href="#8-운영과-ci">8. 운영과 CI</a><a class="l3" href="#8-1-flaky-관리">8-1. flaky 관리</a><a class="l3" href="#8-2-ci-파이프라인">8-2. CI 파이프라인</a><a class="l3" href="#8-3-github-실행-기록">8-3. GitHub 실행 기록</a><a class="l2" href="#9-ai-결과를-어떻게-검증했나">9. AI 결과를 어떻게 검증했나</a><a class="l3" href="#원칙">원칙</a><a class="l3" href="#검증에서-잡혀-고친-사례">검증에서 잡혀 고친 사례</a><a class="l3" href="#추천을-따르지-않은-사례">추천을 따르지 않은 사례</a><a class="l3" href="#직접-써-보며-준-피드백-fqa">직접 써 보며 준 피드백 (FQA)</a><a class="l2" href="#10-한계와-다음-단계">10. 한계와 다음 단계</a><a class="l3" href="#한계">한계</a><a class="l3" href="#다음-단계">다음 단계</a><a class="l2" href="#11-저장소-안내">11. 저장소 안내</a></nav>
+  <nav class="toc" aria-label="이 문서의 목차"><p class="eyebrow">이 문서</p><a class="l2" href="#한눈에-보기">한눈에 보기</a><a class="l3" href="#결과">결과</a><a class="l2" href="#만든-사람과-만든-방식">만든 사람과 만든 방식</a><a class="l2" href="#목차">목차</a><a class="l2" href="#1-직무-역량과-한-일">1. 직무 역량과 한 일</a><a class="l3" href="#주요-업무">주요 업무</a><a class="l3" href="#기본-역량">기본 역량</a><a class="l3" href="#확장-역량">확장 역량</a><a class="l2" href="#2-테스트-환경-구조">2. 테스트 환경 구조</a><a class="l2" href="#3-결함과-원인-분석">3. 결함과 원인 분석</a><a class="l3" href="#세-번째-기기에서-찾은-배치-결함-갤럭시-폴드">세 번째 기기에서 찾은 배치 결함 (갤럭시 폴드)</a><a class="l3" href="#플랫폼-설정을-읽다-찾은-정지-상태-결함">플랫폼 설정을 읽다 찾은 정지 상태 결함</a><a class="l3" href="#결함을-일부러-넣어-본-실험">결함을 일부러 넣어 본 실험</a><a class="l2" href="#4-검증-전략">4. 검증 전략</a><a class="l3" href="#4-1-게이트-단계와-기준">4-1. 게이트 단계와 기준</a><a class="l3" href="#4-2-서비스별-검증">4-2. 서비스별 검증</a><a class="l3" href="#4-3-판정-기준">4-3. 판정 기준</a><a class="l3" href="#4-4-테스트-범위-점검">4-4. 테스트 범위 점검</a><a class="l2" href="#5-e2e-테스트-설계">5. E2E 테스트 설계</a><a class="l3" href="#5-1-양방향-검증과-area-단위-판정">5-1. 양방향 검증과 area 단위 판정</a><a class="l3" href="#5-2-설계-기법">5-2. 설계 기법</a><a class="l3" href="#5-3-테스트-격리">5-3. 테스트 격리</a><a class="l3" href="#5-4-신호-주입-명령">5-4. 신호 주입 명령</a><a class="l2" href="#6-테스트하기-쉽게-앱을-바꾼-점">6. 테스트하기 쉽게 앱을 바꾼 점</a><a class="l2" href="#7-기술-스택">7. 기술 스택</a><a class="l2" href="#8-운영과-ci">8. 운영과 CI</a><a class="l3" href="#8-1-flaky-관리">8-1. flaky 관리</a><a class="l3" href="#8-2-ci-파이프라인">8-2. CI 파이프라인</a><a class="l3" href="#8-3-github-실행-기록">8-3. GitHub 실행 기록</a><a class="l2" href="#9-ai-결과를-어떻게-검증했나">9. AI 결과를 어떻게 검증했나</a><a class="l3" href="#원칙">원칙</a><a class="l3" href="#검증에서-잡혀-고친-사례">검증에서 잡혀 고친 사례</a><a class="l3" href="#추천을-따르지-않은-사례">추천을 따르지 않은 사례</a><a class="l3" href="#직접-써-보며-준-피드백-fqa">직접 써 보며 준 피드백 (FQA)</a><a class="l2" href="#10-한계와-다음-단계">10. 한계와 다음 단계</a><a class="l3" href="#한계">한계</a><a class="l3" href="#다음-단계">다음 단계</a><a class="l2" href="#11-저장소-안내">11. 저장소 안내</a></nav>
 </div>
 <script type="module">
 import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs";
