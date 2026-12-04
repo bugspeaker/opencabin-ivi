@@ -12,5 +12,14 @@ build/
 node_modules/
 *.iml
 
+# 비밀번호 · API 키 · 앱 서명 키. 값이 없는 예시 파일(.env.example)만 올린다
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+*.pem
+
 # 블랙박스 주행 영상 (번호판 · 위치가 담긴 개인 자료). tools/push_drive_videos.py 로 기기에만 올린다
 .drive/
